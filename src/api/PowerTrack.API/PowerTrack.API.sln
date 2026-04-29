@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34728.123
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PowerTrack.API", "PowerTrack.API.csproj", "{84526C1A-DA98-42F1-BDFD-1BBD1B484748}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PowerTrack.Domain", "..\PowerTrack.Domain\PowerTrack.Domain.csproj", "{19CD7DE7-DC4F-406D-82F8-3E6E8132DE4E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{84526C1A-DA98-42F1-BDFD-1BBD1B484748}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{84526C1A-DA98-42F1-BDFD-1BBD1B484748}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{84526C1A-DA98-42F1-BDFD-1BBD1B484748}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{84526C1A-DA98-42F1-BDFD-1BBD1B484748}.Release|Any CPU.Build.0 = Release|Any CPU
+		{19CD7DE7-DC4F-406D-82F8-3E6E8132DE4E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{19CD7DE7-DC4F-406D-82F8-3E6E8132DE4E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{19CD7DE7-DC4F-406D-82F8-3E6E8132DE4E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{19CD7DE7-DC4F-406D-82F8-3E6E8132DE4E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4DD224EB-4A9A-4D5A-A012-0F6DB90A870A}
+	EndGlobalSection
+EndGlobal

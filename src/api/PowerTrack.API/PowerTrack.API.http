@@ -1,0 +1,6 @@
+@PowerTrack.API_HostAddress = https://powertrack.criadoresdesoftware.com.br:5076/
+
+GET {{PowerTrack.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
