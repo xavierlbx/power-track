@@ -1,3 +1,9 @@
+
+### Atenção!!
+- Cópia realizada do projeto principal para mostra.
+
+<br><br>
+
 ![LogoPowerTrack](https://github.com/user-attachments/assets/6bb0715c-38fb-408f-9f07-bd92186712b8)
 
 # Power Track
